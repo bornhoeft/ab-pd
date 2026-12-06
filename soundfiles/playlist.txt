@@ -1,0 +1,4 @@
+../samples/1-4.wav
+../samples/1-4-reverse.wav
+../samples/1-4reverse-spoken.wav
+../samples/1-4reverse-spoken-reverse.wav

@@ -1,0 +1,9 @@
+#N canvas 1759 723 378 186 12;
+#X obj 22 110 one-bang;
+#X obj 22 82 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 22 141 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 75 82 bng 19 250 50 0 empty empty reset 0 -10 0 12 #fcfcfc #000000 #000000;
+#X text 22 23 Bangs are supressed after first one until reset;
+#X connect 0 0 2 0;
+#X connect 1 0 0 0;
+#X connect 3 0 0 1;

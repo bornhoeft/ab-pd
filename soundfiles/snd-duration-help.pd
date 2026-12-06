@@ -1,6 +1,6 @@
 #N canvas 642 431 480 265 12;
 #X text 26 227 (c) 2015 Achim Bornhoeft;
-#X msg 32 65 1-4.wav;
+#X msg 32 65 ../samples/1-4.wav;
 #X floatatom 32 145 8 0 0 1 msec - - 12;
 #X obj 32 106 snd-duration;
 #X obj 174 66 loadbang;

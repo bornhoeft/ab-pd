@@ -19,7 +19,7 @@
 #X obj 498 131 metro 500;
 #X text 197 235 arg 1: min \, arg 2: max \, arg 3: numb of digits \, arg 4: seed;
 #X obj 60 286 sel 2 3 4, f 11;
-#X obj 169 209 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 194 206 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #X text 211 203 bang seed;
 #X msg 59 350 20;
 #X obj 59 413 until;
@@ -126,11 +126,11 @@
 #X floatatom 154 619 5 0 0 0 - - - 0;
 #X text 258 617 (c) 2010/2018/2020 Achim Bornhoeft;
 #X obj 386 458 frandom;
-#X obj 60 235 frandom 2 4 1 12;
 #X obj 66 114 frandom;
 #X obj 59 446 frandom 0 10 2 17;
 #X obj 175 422 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #X text 62 29 [frandom]: Floating point random generator with setable min and max value and number of digits, f 49;
+#X obj 60 235 frandom 0.5 3 2;
 #X connect 1 0 19 0;
 #X connect 3 0 32 1;
 #X connect 3 1 32 2;
@@ -138,8 +138,8 @@
 #X connect 4 0 3 0;
 #X connect 5 0 17 0;
 #X connect 6 0 5 0;
-#X connect 7 0 34 0;
-#X connect 9 0 33 0;
+#X connect 7 0 33 0;
+#X connect 9 0 37 0;
 #X connect 10 0 32 0;
 #X connect 11 0 4 0;
 #X connect 13 0 3 0;
@@ -147,9 +147,9 @@
 #X connect 19 0 14 0;
 #X connect 19 1 15 0;
 #X connect 19 2 16 0;
-#X connect 20 0 33 4;
+#X connect 20 0 37 4;
 #X connect 22 0 26 0;
-#X connect 23 0 35 0;
+#X connect 23 0 34 0;
 #X connect 24 0 27 0;
 #X connect 25 0 28 0;
 #X connect 26 0 23 0;
@@ -159,7 +159,7 @@
 #X connect 28 0 29 0;
 #X connect 28 1 30 0;
 #X connect 32 0 2 0;
-#X connect 33 0 1 0;
-#X connect 34 0 0 0;
-#X connect 35 0 24 0;
-#X connect 36 0 35 4;
+#X connect 33 0 0 0;
+#X connect 34 0 24 0;
+#X connect 35 0 34 4;
+#X connect 37 0 1 0;

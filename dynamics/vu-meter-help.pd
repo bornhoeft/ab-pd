@@ -9,7 +9,7 @@
 #X obj 70 323 vu 19 200 empty empty -1 -10 0 12 #404040 #000000 1 0;
 #X obj 53 279 vu-meter;
 #X obj 50 160 readsf~;
-#X msg 73 131 open 1-4.wav;
+#X msg 73 131 open ../samples/1-4.wav;
 #X obj 49 59 tgl 19 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000 0 1;
 #X obj 296 62 tgl 19 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000 0 1;
 #X msg 181 129 \; pd dsp \$1;
